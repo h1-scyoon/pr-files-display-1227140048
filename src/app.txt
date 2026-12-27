@@ -1,0 +1,3 @@
+application settings
+mode = production
+region = eu
